@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThunderCity - Next Gen Roleplay</title>
+    <link rel="icon" type="image/x-icon" href="./logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="bg-noise"></div>
+    <div class="bg-blob orange"></div>
+    <div class="bg-blob purple"></div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <img src="logo.png" alt="Logo serwera">
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#about">O nas</a>
+                <a href="#features">Świat Gry</a>
+                <a href="rules.html">Regulamin</a>
+                <a href="https://discord.gg/ddMqKz8sez" target="_blank" class="discord-btn">
+                    <i class="fa-brands fa-discord"></i> Discord
+                </a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn-play" onclick="copyIp()">
+                    <i class="fa-solid fa-play"></i> GRAJ
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+        <div id="copy-feedback" class="copy-toast">IP Skopiowane!</div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-content reveal">
+            <img src="logo.png" alt="Logo serwera" class="hero-logo-img">
+            <h1>Twoja nowa <span class="gradient-text">Rzeczywistość</span></h1>
+            <p>Ekonomia Hard. Brak Pay-to-Win. Czysty Roleplay. Dołącz do społeczności, która stawia na jakość rozgrywki
+                i immersję.</p>
+
+            <div class="server-status-row">
+                <div class="status-pill green" id="server-status-pill">
+                    <div class="dot"></div>
+                    <span id="server-status-text">Online</span>
+                </div>
+
+                <div class="status-pill orange">
+                    <div class="dot"></div> Whitelist ON
+                </div>
+
+                <div class="status-pill dark">
+                    <i class="fa-solid fa-users"></i> <span id="online-players">...</span>
+                </div>
+            </div>
+
+            <div class="hero-btns">
+                <button class="btn-hero primary" onclick="copyIp()">
+                    <i class="fa-solid fa-play"></i> Dołącz do gry
+                </button>
+                <a href="rules.html" class="btn-hero secondary">
+                    <i class="fa-solid fa-book-open"></i> Regulamin
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section info-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Filary serwera <span class="highlight">ThunderCity</span></h2>
+                <p>Fundamenty, na których zbudowaliśmy ten serwer.</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-box reveal">
+                    <div class="icon-circle"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h3>Ekonomia</h3>
+                    <p>Realistyczne zarobki i ceny. Każdy wydatek ma znaczenie, a inflacja jest pod stałą kontrolą.</p>
+                </div>
+                <div class="info-box reveal delay-1">
+                    <div class="icon-circle"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Innowacja</h3>
+                    <p>Autorskie systemy UI, telefon, tablet policyjny i systemy, których nie znajdziesz nigdzie
+                        indziej.</p>
+                </div>
+                <div class="info-box reveal delay-2">
+                    <div class="icon-circle"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Bezpieczeństwo</h3>
+                    <p>Zaawansowany Anti-Cheat i aktywna administracja dbająca o poziom rozgrywki 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Świat <span class="highlight">Gry</span></h2>
+                <p>Wybierz swoją ścieżkę kariery w Los Santos.</p>
+            </div>
+
+            <div class="features-list">
+                <div class="feature-row reveal">
+                    <div class="feature-image">
+                        <div class="img-wrapper" style="background-image: url('https://i.imgur.com/4QZ0QZ0.jpeg');">
+                        </div>
+                        <div class="img-glow orange"></div>
+                    </div>
+                    <div class="feature-text">
+                        <div class="tag orange">CRIME</div>
+                        <h3>Organizacje Przestępcze</h3>
+                        <p>Zbuduj imperium od zera. Korzystaj z zaawansowanego systemu narkotyków, przejmuj strefy
+                            wpływów i organizuj napady.</p>
+                        <ul class="feature-points">
+                            <li><i class="fa-solid fa-check"></i> Własne laboratoria</li>
+                            <li><i class="fa-solid fa-check"></i> System reputacji gangów</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="feature-image">
+                        <div class="img-wrapper" style="background-image: url('https://i.imgur.com/4QZ0QZ0.jpeg');">
+                        </div>
+                        <div class="img-glow blue"></div>
+                    </div>
+                    <div class="feature-text">
+                        <div class="tag blue">CIVILIAN</div>
+                        <h3>Legalny Biznes</h3>
+                        <p>Nie musisz łamać prawa, by rządzić miastem. Otwórz własną firmę, zostań magnatem logistycznym
+                            lub prowadź klub.</p>
+                        <ul class="feature-points">
+                            <li><i class="fa-solid fa-check"></i> System firm graczy</li>
+                            <li><i class="fa-solid fa-check"></i> Rozbudowana logistyka</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="feature-image">
+                        <div class="img-wrapper" style="background-image: url('https://i.imgur.com/9Z8QZ0Q.jpeg');">
+                        </div>
+                        <div class="img-glow purple"></div>
+                    </div>
+                    <div class="feature-text">
+                        <div class="tag purple">SERVICES</div>
+                        <h3>Służby Porządkowe</h3>
+                        <p>Dołącz do LSPD lub EMS. Korzystaj z najnowocześniejszych systemów MDT, unikalnych radiowozów
+                            i medycyny.</p>
+                        <ul class="feature-points">
+                            <li><i class="fa-solid fa-check"></i> Autorski Tablet MDT</li>
+                            <li><i class="fa-solid fa-check"></i> Realistyczne procedury</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <img src="logo.png" alt="Logo serwera">
+                    <p>Najwyższej jakości Roleplay w Polsce. Dołącz do nas i stwórz swoją historię bez ograniczeń.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Serwer</h4>
+                    <ul>
+                        <li><a href="#about">O nas</a></li>
+                        <li><a href="#features">Świat Gry</a></li>
+                        <li><a href="rules.html">Regulamin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Społeczność</h4>
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-discord"></i> Discord</a></li>
+                        <li><a href="#"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">ThunderCity &copy; <span id="current-year"></span>. Wszelkie prawa zastrzeżone.
+                </p>
+                <div class="avenly-wrapper">Powered by <a href="https://avenly.pl/" target="_blank"
+                        class="avenly-link">AVENLY</a></div>
+                <div class="socials">
+                    <a href="https://discord.gg/ddMqKz8sez"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
